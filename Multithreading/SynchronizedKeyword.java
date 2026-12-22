@@ -3,7 +3,7 @@ import java.util.*;
 
 class Helper
 {
-	void run()
+	synchronized  void run()
 	{
 		System.out.println(Thread.currentThread().getName()  + "Goes inside of function ");
 		
