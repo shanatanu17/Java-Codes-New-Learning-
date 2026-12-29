@@ -13,14 +13,14 @@ class Resource
 		lock.lock();
 		
 		try{
-			System.out.println(Thread.currentThread().getName() + "entered");
+			System.out.println(Thread.currentThread().getName() + "enter");
 			
 			try{
 				Thread.sleep(2000);
 			}
 			catch(Exception e){}
 			
-			System.out.println(Thread.currentThread().getName() + "existed");
+			System.out.println(Thread.currentThread().getName() + "exit");
 				
 		}
 		finally{
